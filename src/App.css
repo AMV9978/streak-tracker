@@ -1,0 +1,109 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0d0d12;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  color: #f5f5f5;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.subtitle { color: #8b8b9a; margin-top: 0.5rem; }
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0 1.5rem;
+}
+
+.stat {
+  flex: 1;
+  background: #16161f;
+  border: 1px solid #26263a;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.stat-num {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #b39ddb;
+  font-family: "JetBrains Mono", monospace;
+}
+
+.stat-label { font-size: 0.8rem; color: #8b8b9a; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.add-row { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+
+.add-row input {
+  flex: 1;
+  background: #16161f;
+  border: 1px solid #26263a;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  color: #f5f5f5;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.add-row input:focus { outline: none; border-color: #57068c; }
+
+.habit-list { display: flex; flex-direction: column; gap: 1rem; }
+
+.empty { color: #8b8b9a; text-align: center; padding: 2rem; }
+
+.habit-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #16161f;
+  border: 1px solid #26263a;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.habit-card:hover { border-color: #57068c; transform: translateY(-2px); }
+
+.habit-info { display: flex; flex-direction: column; gap: 0.3rem; }
+
+.habit-name { font-size: 1.1rem; font-weight: 600; }
+
+.habit-streak { color: #b39ddb; font-size: 0.9rem; font-family: "JetBrains Mono", monospace; }
+
+.habit-best { color: #8b8b9a; }
+
+.habit-actions { display: flex; gap: 0.5rem; align-items: center; }
+
+button {
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover { opacity: 0.85; }
+
+.btn-add { background: #57068c; color: #fff; }
+.btn-done { background: #57068c; color: #fff; }
+.btn-reset { background: transparent; color: #8b8b9a; border: 1px solid #26263a; }
+.btn-delete { background: transparent; color: #6b6b7a; padding: 0.5rem 0.6rem; }
+.btn-delete:hover { color: #ff5c5c; opacity: 1; }
